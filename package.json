@@ -1,0 +1,23 @@
+{
+  "name": "jianying-draftbox",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "剪映草稿盒 - 一键打包草稿带到新电脑",
+  "author": "GGBOY",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aicent-studio/jianying-draftbox.git"
+  },
+  "scripts": {
+    "start": "node server/index.mjs",
+    "dev": "node server/index.mjs",
+    "icon": "node scripts/generate-icon.mjs",
+    "test": "node scripts/self-test.mjs"
+  },
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "yauzl": "^3.2.0"
+  }
+}

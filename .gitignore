@@ -1,0 +1,14 @@
+# Dependencies & runtime data
+node_modules/
+data/
+*.log
+
+# Rust / Tauri build artifacts
+src-tauri/target/
+src-tauri/gen/
+
+# Packaged archives & temporary files
+*.zip
+*.jypacker_tmp_*
+.DS_Store
+Thumbs.db

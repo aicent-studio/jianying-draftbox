@@ -1,0 +1,33 @@
+[package]
+name = "jianying-packer"
+version = "1.0.0"
+description = "剪映草稿盒 | 一键打包草稿带到新电脑"
+authors = ["GGBOY"]
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+cc = "1"
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-single-instance = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+walkdir = "2"
+uuid = { version = "1", features = ["v4"] }
+rfd = "0.17"
+winreg = "0.56"
+chrono = "0.4"
+percent-encoding = "2"
+
+[profile.release]
+panic = "abort"
+codegen-units = 1
+lto = true
+opt-level = 2
+strip = true
+
+[patch.crates-io]
+webview2-com-sys = { path = "vendor/webview2-com-sys" }
